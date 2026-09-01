@@ -1,0 +1,114 @@
+{
+    "id": "death-note",
+    "title": "Death Note",
+    "score": 91,
+    "image": "./images/background/deathNoteLogo.png",
+    "description": "Death Note follows a brilliant high school student who gains the power to kill anyone by writing their name in a supernatural notebook. What begins as an attempt to create a crime-free world quickly turns into a psychological battle of wits between geniuses. The series explores justice, morality, and the danger of absolute power.",
+    "review": "Death Note is a gripping psychological thriller, full of mind games, clever strategies, and nonstop tension. The cat-and-mouse battle between Light and L keeps the plot unpredictable and engaging. Every move feels calculated, making the story feel like a real-life chess match. With its dark themes and iconic moments, it remains one of the most unforgettable anime ever made.",
+    "genres": ["Anime", "Supernatural", "Psychological Thriller", "Mystery", "Crime", "2 seasons", "37 episodes"],
+    "episodes": 37,
+    "ratings": {
+        "clever": 97,
+        "suspense": 97,
+        "animation": 88,
+        "plot": 96,
+        "rewatch": 92,
+        "pacing": 90,
+        "worldBuilding": 86,
+        "characterDevelopment": 88
+    },
+    "favouriteCharacters": [
+        {
+            "name": "L",
+            "description": "Genius | Relentless | Eccentric",
+            "score": 93,
+            "image": "./images/characters/deathNote/L.png"
+        },
+        {
+            "name": "Ryuk",
+            "description": "Chaotic | Amused | Detached",
+            "score": 90,
+            "image": "./images/characters/deathNote/Ryuk.png"
+        },
+        {
+            "name": "Misa Amane",
+            "description": "Emotional | Devoted | Energetic",
+            "score": 90,
+            "image": "./images/characters/deathNote/Misa.png"
+        },
+        {
+            "name": "Soichiro Yagami",
+            "description": "Principled | Honorable | Justice-oriented",
+            "score": 86,
+            "image": "./images/characters/deathNote/Soichiro.png"
+        }
+    ],
+    "charactersCast": [
+        {
+            "name": "Light Yagami",
+            "description": "A genius student with manipulative skills who uses Death Note to impose his subjective sense of justice.",
+            "score": 37,
+            "image": "./images/characters/deathNote/Light.png"
+        },
+        {
+            "name": "Touta Matsuda",
+            "description": "An earnest - but inexperienced - investigator who hunts down Kira, the Death Note's owner.",
+            "score": 35,
+            "image": "./images/characters/deathNote/Matsuda.png"
+        },
+        {
+            "name": "Shuichi Aizawa",
+            "description": "A loyal detective who prioritizes duty over selfishness and ambition.",
+            "score": 31,
+            "image": "./images/characters/deathNote/Aizawa.png"
+        },
+        {
+            "name": "Ryuk",
+            "description": "A bored Shinigami creature, who drops Death Note in the human world on purpose, only to be entertained.",
+            "score": 30,
+            "image": "./images/characters/deathNote/Ryuk.png"
+        },
+        {
+            "name": "Soichiro Yagami",
+            "description": "A righteous police chief, fully devoted to justice, who disregards the personal cost.",
+            "score": 27,
+            "image": "./images/characters/deathNote/Soichiro.png"
+        },
+        {
+            "name": "L",
+            "description": "An eccentric strategist, a mysterious detective with hidden identity, who tries to outsmart Kira.",
+            "score": 25,
+            "image": "./images/characters/deathNote/L.png"
+        },
+        {
+            "name": "Misa Amane",
+            "description": "A famous idol, who shares the same ideals with Kira and gets obsessed with meeting him.",
+            "score": 25,
+            "image": "./images/characters/deathNote/Misa.png"
+        },
+        {
+            "name": "Kanzo Mogi",
+            "description": "A quiet investigator, who supports the operations to track Kira, participating in dangerous ventures.",
+            "score": 21,
+            "image": "./images/characters/deathNote/Kanzo.png"
+        },
+        {
+            "name": "Watari",
+            "description": "The loyal assistant of L, the only person who knows him, helping him with intelligence and resources.",
+            "score": 19,
+            "image": "./images/characters/deathNote/Watari.png"
+        },
+        {
+            "name": "Rem",
+            "description": "An emotional and devoted Shinigami, who is willing to defy the Shinigami rules for her emotions.",
+            "score": 11,
+            "image": "./images/characters/deathNote/Rem.png"
+        },
+        {
+            "name": "Near",
+            "description": "A calm and smart detective who carefully hunts downs Kira.",
+            "score": 9,
+            "image": "./images/characters/deathNote/Near.png"
+        }
+    ]
+}

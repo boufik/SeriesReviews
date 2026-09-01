@@ -1,0 +1,170 @@
+{
+    "id": "the-office",
+    "title": "The Office",
+    "score": 95,
+    "image": "./images/background/theOfficeLogo.png",
+    "description": "The Office is a mockumentary-style sitcom that follows the everyday lives of employees at the Dunder Mifflin paper company. Through awkward interviews, workplace drama, and absurd situations, the show turns ordinary office life into a source of endless comedy. Its humor is built on character flaws, social discomfort, and human relatability.",
+    "review": "The Office excels at blending cringe comedy with heartfelt character moments. Michael Scott's misguided leadership, Dwight's intensity, and Jim's pranks create a perfect balance of chaos and charm. The humor feels natural, the characters grow over time, and the show remains endlessly rewatchable. It's a comfort series that delivers both laughs and emotional payoff.",
+    "genres": ["Mockumentary", "Sitcom", "Workplace comedy", "Cringe Comedy", "9 seasons", "190 episodes"],
+    "episodes": 190,
+    "ratings": {
+        "clever": 100,
+        "funny": 95,
+        "relaxing": 95,
+        "politicallyCorrect": 5,
+        "cringe": 87,
+        "comfortZone": 98,
+        "acting": 92,
+        "rewatch": 100,
+        "pacing": 74,
+        "characterDevelopment": 90
+    },
+    "favouriteCharacters": [
+        {
+            "name": "Dwight Schrute",
+            "description": "Intense | Loyal | Control Freak",
+            "score": 100,
+            "image": "./images/characters/theOffice/Dwight.png"
+        },
+        {
+            "name": "Michael Scott",
+            "description": "Clueless | Hilarious | Emotional",
+            "score": 98,
+            "image": "./images/characters/theOffice/Michael.png"
+        },
+        {
+            "name": "Kelly Kapoor",
+            "description": "Dramatic | Obsessed | Talkative",
+            "score": 96,
+            "image": "./images/characters/theOffice/Kelly.png"
+        },
+        {
+            "name": "David Wallace",
+            "description": "Rational | Calm | Supportive",
+            "score": 95,
+            "image": "./images/characters/theOffice/David.png"
+        },
+        {
+            "name": "Holly Flax",
+            "description": "Quirky | Kind | Empathetic",
+            "score": 95,
+            "image": "./images/characters/theOffice/Holly.png"
+        },
+        {
+            "name": "Erin Hannon",
+            "description": "Innocent | Cheerful | Naive",
+            "score": 94,
+            "image": "./images/characters/theOffice/Erin.png"
+        },
+        {
+            "name": "Karen Filipelli",
+            "description": "Professional | Confident | Balanced",
+            "score": 88,
+            "image": "./images/characters/theOffice/Karen.png"
+        }
+    ],
+    "charactersCast": [
+        {
+            "name": "Michael Scott",
+            "description": "A chaotic, socially-awkward manager, who desperately wants to be loved by his employees.",
+            "score": 143,
+            "image": "./images/characters/theOffice/Michael.png"
+        },
+        {
+            "name": "Dwight Schrute",
+            "description": "A hyper-competitive salesman obsessed with authority, rules, and beet farming - a hilarious figure.",
+            "score": 190,
+            "image": "./images/characters/theOffice/Dwight.png"
+        },
+        {
+            "name": "Jim Halpert",
+            "description": "A laid-back prankster who revitalizes the office and balances sarcasm with genuine emotional depth.",
+            "score": 190,
+            "image": "./images/characters/theOffice/Jim.png"
+        },
+        {
+            "name": "Pam Beesly",
+            "description": "A kind and artistic receptionist who wants to feel real love.",
+            "score": 190,
+            "image": "./images/characters/theOffice/Pam.png"
+        },
+        {
+            "name": "Stanley Hudson",
+            "description": "A constantly bored employee, who despises meetings and loves crossword puzzles.",
+            "score": 190,
+            "image": "./images/characters/theOffice/Stanley.png"
+        },
+        {
+            "name": "Kevin Malone",
+            "description": "A slow-talking accountant with a childlike personality with a few unexpected wisdom moments.",
+            "score": 190,
+            "image": "./images/characters/theOffice/Kevin.png"
+        },
+        {
+            "name": "Angela Martin",
+            "description": "A snob, strict and judgmental accountant obsessed with cats and moral superiority.",
+            "score": 190,
+            "image": "./images/characters/theOffice/Angela.png"
+        },
+        {
+            "name": "Meredith Palmer",
+            "description": "A reckless employee known for her wild lifestyle and inappropriate behavior.",
+            "score": 188,
+            "image": "./images/characters/theOffice/Meredith.png"
+        },
+        {
+            "name": "Phyllis Lapin",
+            "description": "A sweet-seeming office worker with hidden passive-aggressive tendencies.",
+            "score": 188,
+            "image": "./images/characters/theOffice/Phyllis.png"
+        },
+        {
+            "name": "Creed Bratton",
+            "description": "A mysterious and unpredictable employee with a questionable past.",
+            "score": 183,
+            "image": "./images/characters/theOffice/Creed.png"
+        },
+        {
+            "name": "Oscar Martinez",
+            "description": "An intelligent accountant who loves correcting others with dry sarcasm.",
+            "score": 178,
+            "image": "./images/characters/theOffice/Oscar.png"
+        },
+        {
+            "name": "Ryan Howard",
+            "description": "An ambitious temporary worker who constantly reinvents himself for personal gain.",
+            "score": 167,
+            "image": "./images/characters/theOffice/Ryan.png"
+        },
+        {
+            "name": "Kelly Kapoor",
+            "description": "A pop cultule-obsessed employee who thrives on drama and romance, seeking attention.",
+            "score": 161,
+            "image": "./images/characters/theOffice/Kelly.png"
+        },
+        {
+            "name": "Andy Bernard",
+            "description": "An overly enthusiastic salesman desperate for approval and attention.",
+            "score": 149,
+            "image": "./images/characters/theOffice/Andy.png"
+        },
+        {
+            "name": "Toby Flenderson",
+            "description": "A quiet HR representative who constantly clashes with Michael regarding corporate behaviour.",
+            "score": 139,
+            "image": "./images/characters/theOffice/Toby.png"
+        },
+        {
+            "name": "Darryl Philbin",
+            "description": "A warehouse manager with dry humor and strong leadership skills.",
+            "score": 120,
+            "image": "./images/characters/theOffice/Darryl.png"
+        },
+        {
+            "name": "Erin Hannon",
+            "description": "A naive, cheerful receptionist with childlike innocence and optimism.",
+            "score": 104,
+            "image": "./images/characters/theOffice/Erin.png"
+        }
+    ]
+}

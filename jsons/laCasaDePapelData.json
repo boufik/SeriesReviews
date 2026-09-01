@@ -1,0 +1,121 @@
+{
+    "id": "la-casa-de-papel",
+    "title": "La Casa de Papel",
+    "score": 88,
+    "image": "./images/background/laCasaDePapelLogo.png",
+    "description": "La Casa de Papel follows a group of highly specialized criminals led by a mysterious mastermind as they attempt an ambitious, high-stakes heist in Spain. What begins as a carefully calculated operation quickly turns into a psychological battle involving loyalty, love, and power. The show blends intense action with emotional drama and strategic mind games.",
+    "review": "La Casa de Papel delivers thrilling heist action driven by clever planning, emotional tension, and unpredictable twists. The Professor's chess-like strategies keep the story engaging, while the crew's internal conflicts add strong character depth. The series shines in suspense and dramatic moments, even if some later arcs lean more on chaos than logic. It's stylish, intense, and highly binge-worthy.",
+    "genres": ["Heist", "Crime Drama", "Thriller", "3 seasons", "41 episodes"],
+    "episodes": 41,
+    "ratings": {
+        "clever": 88,
+        "suspense": 90,
+        "acting": 92,
+        "plot": 93,
+        "rewatch": 81,
+        "cinematography": 86,
+        "pacing": 85,
+        "worldBuilding": 88,
+        "characterDevelopment": 90
+    },
+    "favouriteCharacters": [
+        {
+            "name": "Berlin",
+            "description": "Charismatic | Cultured | Authoritarian",
+            "score": 96,
+            "image": "./images/characters/laCasaDePapel/Berlin.png"
+        },
+        {
+            "name": "Nairobi",
+            "description": "Confident | Strong-willed | Robust",
+            "score": 90,
+            "image": "./images/characters/laCasaDePapel/Nairobi.png"
+        },
+        {
+            "name": "Moscow",
+            "description": "Selfless | Protective | Honest",
+            "score": 88,
+            "image": "./images/characters/laCasaDePapel/Moscow.png"
+        },
+        {
+            "name": "Palermo",
+            "description": "Intelligent | Unstable | Obsessive",
+            "score": 84,
+            "image": "./images/characters/laCasaDePapel/Palermo.png"
+        }
+    ],
+    "charactersCast": [
+        {
+            "name": "Tokio",
+            "description": "A reckless personality with higly impulsive nature, capable of brining chaos.",
+            "score": 41,
+            "image": "./images/characters/laCasaDePapel/Tokio.png"
+        },
+        {
+            "name": "El Profesor",
+            "description": "A meticuluous mastermind with unmatched strategic attitude, who has planned every move before the heist.",
+            "score": 41,
+            "image": "./images/characters/laCasaDePapel/ElProfesor.png"
+        },
+        {
+            "name": "Raquel Murillo",
+            "description": "A smart inspector who is torn between duty and emotions, as she is get deeply involved in the case.",
+            "score": 41,
+            "image": "./images/characters/laCasaDePapel/Raquel.png"
+        },
+        {
+            "name": "Berlin",
+            "description": "An authoritarian leader that instructs the bandits, with his elegance hiding his ruthless ambitions.",
+            "score": 41,
+            "image": "./images/characters/laCasaDePapel/Berlin.png"
+        },
+        {
+            "name": "Rio",
+            "description": "A young tech expert, whose innocence does not fit well with the brutal reality of crime.",
+            "score": 41,
+            "image": "./images/characters/laCasaDePapel/Rio.png"
+        },
+        {
+            "name": "Denver",
+            "description": "A hot-headed fighter, known for his explosive emotions and distinctive laugh.",
+            "score": 41,
+            "image": "./images/characters/laCasaDePapel/Denver.png"
+        },
+        {
+            "name": "Monica Gaztambide",
+            "description": "A hostage who transforms into a resilient and fearless member of the team.",
+            "score": 41,
+            "image": "./images/characters/laCasaDePapel/Monica.png"
+        },
+        {
+            "name": "Helsinki",
+            "description": "A silent enforcer with a surprisingly soft and loyal heart.",
+            "score": 41,
+            "image": "./images/characters/laCasaDePapel/Helsinki.png"
+        },
+        {
+            "name": "Arturo Roman",
+            "description": "An opportunistic and manipulative hostage who constantly seeks attention and control.",
+            "score": 36,
+            "image": "./images/characters/laCasaDePapel/Arturo.png"
+        },
+        {
+            "name": "Nairobi",
+            "description": "A fearless and passionate leader who keeps the team united under pressure.",
+            "score": 34,
+            "image": "./images/characters/laCasaDePapel/Nairobi.png"
+        },
+        {
+            "name": "Palermo",
+            "description": "A brilliant but emotionally unstable strategist obsessed with perfection.",
+            "score": 26,
+            "image": "./images/characters/laCasaDePapel/Palermo.png"
+        },
+        {
+            "name": "Marsella",
+            "description": "A calm and efficient fixer who handles the team's external operations with precision.",
+            "score": 26,
+            "image": "./images/characters/laCasaDePapel/Marsella.png"
+        }
+    ]
+}

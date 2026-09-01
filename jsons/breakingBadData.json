@@ -1,0 +1,108 @@
+{
+    "id": "breaking-bad",
+    "title": "Breaking Bad",
+    "score": 96,
+    "image": "./images/background/breakingBadLogo.png",
+    "description": "Breaking Bad follows a struggling chemistry teacher who turns to the drug trade after a life-altering diagnosis. What begins as a desperate attempt to provide for family slowly evolves into a dark, character-driven exploration of power, pride, and moral decay, told with exceptional precision and tension.",
+    "review": "Breaking Bad is a masterclass in long-form storytelling, built on smart writing, slow-burn tension, and unforgettable character arcs. The plot escalates organically, with clever strategies and shocking turns that always feel earned rather than forced. It stands out for its psychological depth, ruthless realism, and the way every choice has consequences. This is not just a crime show - it is a study of ambition and ego wrapped in suspense and explosive drama.",
+    "genres": ["Crime Drama", "Thriller", "Neo-Western", "Tragedy", "5 seasons", "62 episodes"],
+    "episodes": 62,
+    "ratings": {
+        "clever": 98,
+        "suspense": 90,
+        "acting": 98,
+        "plot": 100,
+        "rewatch": 92,
+        "cinematography": 92,
+        "pacing": 55,
+        "worldBuilding": 94
+    },
+    "favouriteCharacters": [
+        {
+            "name": "Hank Schrader",
+            "description": "Justice-oriented | Determined | Helpful",
+            "score": 94,
+            "image": "./images/characters/breakingBad/HankSchrader.png"
+        },
+        {
+            "name": "Saul Goodman",
+            "description": "Cunning | Talented | Problem solver",
+            "score": 88,
+            "image": "./images/characters/breakingBad/SaulGoodman.png"
+        },
+        {
+            "name": "Jesse Pinkman",
+            "description": "Loyal | Emotional | Broken",
+            "score": 85,
+            "image": "./images/characters/breakingBad/JessePinkman.png"
+        },
+        {
+            "name": "Walter White",
+            "description": "Brilliant | Proud | Ruthless",
+            "score": 80,
+            "image": "./images/characters/breakingBad/WalterWhite.png"
+        }
+    ],
+    "charactersCast": [
+        {
+            "name": "Walter White",
+            "description": "Bryan Cranston flawlessly performs as a gifted chemist whose pride and ambition turn him into a meth kingpin.",
+            "score": 62,
+            "image": "./images/characters/breakingBad/WalterWhite.png"
+        },
+        {
+            "name": "Jesse Pinkman",
+            "description": "Aaron Paul portrays a troubled yet empathetic partner, torn between guilt, loyalty, and survival.",
+            "score": 62,
+            "image": "./images/characters/breakingBad/JessePinkman.png"
+        },
+        {
+            "name": "Skyler White",
+            "description": "Anna Gunn plays a conflicted wife, forced to navigate moral compromises to protect her family.",
+            "score": 62,
+            "image": "./images/characters/breakingBad/SkylerWhite.png"
+        },
+        {
+            "name": "Hank Schrader",
+            "description": "Dean Norris embodies a determined DEA agent who endlessly seeks for justice.",
+            "score": 62,
+            "image": "./images/characters/breakingBad/HankSchrader.png"
+        },
+        {
+            "name": "Marie Schrader",
+            "description": "Betsy Brandt plays a volatile yet loyal character, struggling with insecurity and honesty.",
+            "score": 62,
+            "image": "./images/characters/breakingBad/MarieSchrader.png"
+        },
+        {
+            "name": "Walter White Jr",
+            "description": "RJ Mitte is an honest, inoocent, principled son, who represents moral clarity amid chaos.",
+            "score": 62,
+            "image": "./images/characters/breakingBad/WalterWhiteJr.png"
+        },
+        {
+            "name": "Saul Goodman",
+            "description": "Bob Odenkirk shines as a morally flexible lawyer whose humor and skills help him survive.",
+            "score": 43,
+            "image": "./images/characters/breakingBad/SaulGoodman.png"
+        },
+        {
+            "name": "Steven Gomez",
+            "description": "Steven Michael Quezada is also a DEA agent, determined to fight drugs and crime.",
+            "score": 34,
+            "image": "./images/characters/breakingBad/StevenGomez.png"
+        },
+        {
+            "name": "Mike Ehrmantraut",
+            "description": "Jonathan Banks is a disciplined hitman, guided by a personal code and professional loyalty.",
+            "score": 28,
+            "image": "./images/characters/breakingBad/MikeEhrmantraut.png"
+        },
+        {
+            "name": "Gustavo Fring",
+            "description": "Giancarlo Esposito portrays a calm, methodical, ruthless crime boss whose discipline makes him look terrifying.",
+            "score": 26,
+            "image": "./images/characters/breakingBad/GustavoFring.png"
+        }
+    ]
+}

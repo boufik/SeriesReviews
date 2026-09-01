@@ -1,0 +1,133 @@
+{
+    "id": "game-of-thrones",
+    "title": "Game Of Thrones",
+    "score": 94,
+    "image": "./images/background/gameOfThronesLogo.png",
+    "description": "Game of Thrones is an epic fantasy saga where noble families fight for control of the Iron Throne while an ancient threat rises in the North. Political schemes, brutal wars, and shifting alliances shape a world where power is never secure. The series blends medieval drama with dark fantasy on a massive scale.",
+    "review": "Game of Thrones delivers an intense mix of political intrigue, shocking twists, and large-scale battles. The early seasons are defined by smart writing, unpredictable outcomes, and morally complex characters. Power struggles feel realistic, ruthless, and constantly evolving. While the final seasons divided fans, the journey remains one of TV's most ambitious and unforgettable shows.",
+    "genres": ["Epic Fantasy", "Drama Action", "Political Intrigue", "8 seasons", "73 episodes"],
+    "episodes": 73,
+    "ratings": {
+        "clever": 90,
+        "suspense": 94,
+        "acting": 96,
+        "plot": 96,
+        "rewatch": 88,
+        "cinematography": 96,
+        "pacing": 90,
+        "worldBuilding": 100,
+        "characterDevelopment": 100
+    },
+    "favouriteCharacters": [
+        {
+            "name": "Ned Stark",
+            "description": "Honorable | Principled | Heroic",
+            "score": 97,
+            "image": "./images/characters/gameOfThrones/Ned.png"
+        },
+        {
+            "name": "Tyrion Lannister",
+            "description": "Sharp-minded | Strategic | Righteous",
+            "score": 95,
+            "image": "./images/characters/gameOfThrones/Tyrion.png"
+        },
+        {
+            "name": "Catelyn Stark",
+            "description": "Strong-willed | Loyal | Protective",
+            "score": 95,
+            "image": "./images/characters/gameOfThrones/Catelyn.png"
+        },
+        {
+            "name": "Hodor",
+            "description": "Pure-hearted | Selfless | Loyal",
+            "score": 94,
+            "image": "./images/characters/gameOfThrones/Hodor.png"
+        },
+        {
+            "name": "Daenerys Targaryen",
+            "description": "Determined | Ambitious | Charismatic",
+            "score": 92,
+            "image": "./images/characters/gameOfThrones/Daenerys.png"
+        },
+        {
+            "name": "Night King",
+            "description": "Mysterious | Relentless | Destructive",
+            "score": 85,
+            "image": "./images/characters/gameOfThrones/NightKing.png"
+        }
+    ],
+    "charactersCast": [
+        {
+            "name": "Tyrion Lannister",
+            "description": "A brilliant noble who accurately decodes the political scenery and survives through intelligence and calculated moves.",
+            "score": 68,
+            "image": "./images/characters/gameOfThrones/Tyrion.png"
+        },
+        {
+            "name": "Cersei Lannister",
+            "description": "An evil, ruthless queen, who rules the empire with fear and manipulation, looking for her own interests.",
+            "score": 63,
+            "image": "./images/characters/gameOfThrones/Cersei.png"
+        },
+        {
+            "name": "Jon Snow",
+            "description": "A brave leader who is ready to fight the unknown threat of the Seven Kingdoms.",
+            "score": 63,
+            "image": "./images/characters/gameOfThrones/JonSnow.png"
+        },
+        {
+            "name": "Daenerys Targaryen",
+            "description": "A visionary conqueror who frees slaves and attempts to reclaim her family's position to the Iron Throne.",
+            "score": 62,
+            "image": "./images/characters/gameOfThrones/Daenerys.png"
+        },
+        {
+            "name": "Sansa Stark",
+            "description": "A naive, helpless girl who slowly transforms into a powerful political leader with influence.",
+            "score": 60,
+            "image": "./images/characters/gameOfThrones/Sansa.png"
+        },
+        {
+            "name": "Arya Stark",
+            "description": "A fearless assassin who has devoted her life to training in combat, so that she takes revenge for her family.",
+            "score": 60,
+            "image": "./images/characters/gameOfThrones/Arya.png"
+        },
+        {
+            "name": "Jaime Lannister",
+            "description": "A conflicted knight torn between honor, love, and personal redemption.",
+            "score": 56,
+            "image": "./images/characters/gameOfThrones/Jaime.png"
+        },
+        {
+            "name": "Jorah Mormont",
+            "description": "A loyal warrior who devotes his life to protecting Daenerys at any cost.",
+            "score": 53,
+            "image": "./images/characters/gameOfThrones/Jorah.png"
+        },
+        {
+            "name": "Theon Greyjoy",
+            "description": "A broken noble seeking forgiveness after betrayal and identity loss.",
+            "score": 48,
+            "image": "./images/characters/gameOfThrones/Theon.png"
+        },
+        {
+            "name": "Samwell Tarly",
+            "description": "A kind-hearted scholar who proves courage isn't limited to warriors.",
+            "score": 48,
+            "image": "./images/characters/gameOfThrones/Sam.png"
+        },
+        {
+            "name": "Lord Varys",
+            "description": "A master of secrets who manipulates information for political balance - widely known as the master of whispers.",
+            "score": 46,
+            "image": "./images/characters/gameOfThrones/Varys.png"
+        },
+        {
+            "name": "Davos Seaworth",
+            "description": "A humble advisor guided by loyalty, honesty, and moral clarity.",
+            "score": 42,
+            "image": "./images/characters/gameOfThrones/Davos.png"
+        }
+    ]
+}

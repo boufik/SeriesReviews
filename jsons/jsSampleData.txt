@@ -1,0 +1,36 @@
+{
+    id: "",
+    title: "",
+    score: 0,
+    image: "./images/background/Logo.png",
+    description: "",
+    review: "",
+    genres: ["", "", "", " seasons", " episodes"],
+    episodes: 0,
+    ratings: {
+        clever: 0,
+        suspense: 0,
+        acting: 0,
+        plot: 0,
+        rewatch: 0,
+        cinematography: 0,
+        pacing: 0,
+        worldBuilding: 0
+    },
+    favouriteCharacters: [
+        { name: "", description: " | | ", score: 0, image: "./images/characters/.png" },
+        { name: "", description: " | | ", score: 0, image: "./images/characters/.png" },
+        { name: "", description: " | | ", score: 0, image: "./images/characters/.png" }
+    ],
+    charactersCast: [
+        { name: "", description: "", score: 0, image: "./images/characters/.png" },
+        { name: "", description: "", score: 0, image: "./images/characters/.png" },
+        { name: "", description: "", score: 0, image: "./images/characters/.png" },
+        { name: "", description: "", score: 0, image: "./images/characters/.png" },
+        { name: "", description: "", score: 0, image: "./images/characters/.png" },
+        { name: "", description: "", score: 0, image: "./images/characters/.png" },
+        { name: "", description: "", score: 0, image: "./images/characters/.png" },
+        { name: "", description: "", score: 0, image: "./images/characters/.png" },
+        { name: "", description: "", score: 0, image: "./images/characters/.png" }
+      ]
+};

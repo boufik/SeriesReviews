@@ -1,0 +1,96 @@
+{
+    "id": "prison-break",
+    "title": "Prison Break",
+    "score": 100,
+    "image": "./images/background/prisonBreakLogo.png",
+    "description": "An engineer gets himself incarcerated to break his wrongly convicted brother out of a maximum security prison. Prison Break is a high-concept thriller built around a brilliant escape plan and relentless momentum. It combines conspiracies, brotherhood, and survival into a tightly wound narrative that constantly raises the stakes without relying on cheap gimmicks.",
+    "review": "Prison Break delivers an adrenaline-fueled ride through its first season with brilliant plotting and character development. The show's strength lies in its meticulous attention to detail and the elaborate escape plan that unfolds. Michael Scofield's genius is matched by the diverse cast of inmates, each with their own motivations. While later seasons may lose some momentum, the original concept remains brilliant. This show is pure adrenaline: smart twists, constant cliffhangers, and genuinely clever plans that reward attention. It combines strategy, action, and emotional loyalty.",
+    "genres": ["Crime Drama", "Action Thriller", "Conspiracy Series", "5 seasons", "90 episodes"],
+    "episodes": 90,
+    "ratings": {
+        "clever": 100,
+        "suspense": 95,
+        "acting": 88,
+        "plot": 98,
+        "rewatch": 90,
+        "cinematography": 80,
+        "pacing": 91,
+        "worldBuilding": 84
+    },
+    "favouriteCharacters": [
+        {
+            "name": "Alexander Mahone",
+            "description": "Brilliant | Controversial | Obsessive",
+            "score": 97,
+            "image": "./images/characters/prisonBreak/AlexanderMahone.png"
+        },
+        {
+            "name": "Michael Scofield",
+            "description": "Genius | Compassionate | Protective",
+            "score": 92,
+            "image": "./images/characters/prisonBreak/MichaelScofield.png"
+        },
+        {
+            "name": "Lincoln Burrows",
+            "description": "Faithful | Strong | Redemptive",
+            "score": 86,
+            "image": "./images/characters/prisonBreak/LincolnBurrows.png"
+        }
+    ],
+    "charactersCast": [
+        {
+            "name": "Michael Scofield",
+            "description": "Wentworth Miller plays the role of a genius engineer. He is a protective brother with self-sacrifising nature.",
+            "score": 90,
+            "image": "./images/characters/prisonBreak/MichaelScofield.png"
+        },
+        {
+            "name": "Lincoln Burrows",
+            "description": "Dominic Purcell is wrongly convicted, but he remains resilient under unfavorable conditions.",
+            "score": 90,
+            "image": "./images/characters/prisonBreak/LincolnBurrows.png"
+        },
+        {
+            "name": "Fernando Sucre",
+            "description": "Amaury Nolasco is a street-smart, honorable, determined and loyal friend.",
+            "score": 90,
+            "image": "./images/characters/prisonBreak/Sucre.png"
+        },
+        {
+            "name": "Theodore Bagwell",
+            "description": "Robert Knepper plays a sadistic, intelligent and ruthless psychopath criminal, without any ethical boundaries.",
+            "score": 87,
+            "image": "./images/characters/prisonBreak/Tbag.png"
+        },
+        {
+            "name": "Sara Tancredi",
+            "description": "Sarah Wayne Callies is an empathetic and principled doctor in the prison, who interacts with inmates.",
+            "score": 79,
+            "image": "./images/characters/prisonBreak/Sara.png"
+        },
+        {
+            "name": "Brad Bellick",
+            "description": "Wade Williams is a corrupted, power-hungry policeman, who acts as an antagonist in the show.",
+            "score": 62,
+            "image": "./images/characters/prisonBreak/BradBellick.png"
+        },
+        {
+            "name": "Alexander Mahone",
+            "description": "William Fichtner is a brilliant, morally conflicted FBI agent who hunts down the prisoners.",
+            "score": 59,
+            "image": "./images/characters/prisonBreak/AlexanderMahone.png"
+        },
+        {
+            "name": "Paul Kellerman",
+            "description": "Paul Adelstein is a cold hitman, who works for a criminal organization.",
+            "score": 51,
+            "image": "./images/characters/prisonBreak/PaulKellerman.png"
+        },
+        {
+            "name": "Benjamin Franklin",
+            "description": "Rockmond Dunbar is a strategic and survival-focused individual, who cares deeply about his family.",
+            "score": 46,
+            "image": "./images/characters/prisonBreak/Cnote.png"
+        }
+    ]
+}

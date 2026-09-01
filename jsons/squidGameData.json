@@ -1,0 +1,132 @@
+{
+    "id": "squid-game",
+    "title": "Squid Game",
+    "score": 91,
+    "image": "./images/background/squidGameLogo.png",
+    "description": "Squid Game follows financially desperate individuals who accept a mysterious invitation to compete in deadly games for a life-changing prize. What starts as a brutal survival contest expands into a wider exploration of power, exploitation, and moral collapse across multiple seasons, exposing both the players and the system behind the games.",
+    "review": "Squid Game delivers intense suspense through simple rules, shocking twists, and high emotional stakes. Beyond its violence, the show succeeds by forcing characters into impossible moral choices and slowly revealing the machinery behind the games.",
+    "genres": ["Survival Drama", "Psychological Thriller", "Social Commentary", "Dystopian Tragedy", "3 seasons", "22 episodes"],
+    "episodes": 22,
+    "ratings": {
+        "clever": 89,
+        "suspense": 97,
+        "acting": 93,
+        "plot": 98,
+        "rewatch": 87,
+        "cinematography": 90,
+        "pacing": 90,
+        "worldBuilding": 85
+    },
+    "favouriteCharacters": [
+        {
+            "name": "Frontman",
+            "description": "Cold | Controlled | Controversial",
+            "score": 98,
+            "image": "./images/characters/squidGame/Frontman.png"
+        },
+        {
+            "name": "Jang Geum-ja (Player 349)",
+            "description": "Kind | Empathetic | Helpful",
+            "score": 96,
+            "image": "./images/characters/squidGame/Geumja.png"
+        },
+        {
+            "name": "Seong Gi-hoon (Player 456)",
+            "description": "Empathetic | Moral | Resilient",
+            "score": 95,
+            "image": "./images/characters/squidGame/Gihoon.png"
+        },
+        {
+            "name": "Cho Hyun-ju (Player 120)",
+            "description": "Strong | Moral | Compassionate",
+            "score": 94,
+            "image": "./images/characters/squidGame/Hyunju.png"
+        },
+        {
+            "name": "Ali Abdul (Player 199)",
+            "description": "Kind | Innocent | Protective",
+            "score": 94,
+            "image": "./images/characters/squidGame/AliAbdul.png"
+        },
+        {
+            "name": "Gyeong-seok (Player 246)",
+            "description": "Courageous | Self-sacrifising | Survivor",
+            "score": 92,
+            "image": "./images/characters/squidGame/Gyeong.png"
+        },
+        {
+            "name": "Kim Jun-hee (Player 222)",
+            "description": "Lovable | Kind | Protective",
+            "score": 90,
+            "image": "./images/characters/squidGame/Junhee.png"
+        }
+    ],
+    "charactersCast": [
+        {
+            "name": "Seong Gi-hoon (Player 456)",
+            "description": "Lee Jung-jae delivers a deeply human performance as Player 456, whose resilience is usually tested.",
+            "score": 22,
+            "image": "./images/characters/squidGame/Gihoon.png"
+        },
+        {
+            "name": "Hwang Jun-ho",
+            "description": "Wi Ha-joon portrays a police officer, who is determined to end the brutal games.",
+            "score": 19,
+            "image": "./images/characters/squidGame/Junho.png"
+        },
+        {
+            "name": "Front Man",
+            "description": "Lee Byung-hun embodies the Front Man, a disciplined criminal who enforces the order and justice during games.",
+            "score": 18,
+            "image": "./images/characters/squidGame/Frontman.png"
+        },
+        {
+            "name": "Lee Myung-gi (Player 333)",
+            "description": "Yim Si-wan plays the role of a smart competitor with survival instincts.",
+            "score": 12,
+            "image": "./images/characters/squidGame/Myunggi.png"
+        },
+        {
+            "name": "Kang No-eul",
+            "description": "Park Gyu-young portrays a composed executor with high endurance and emotional distance.",
+            "score": 12,
+            "image": "./images/characters/squidGame/Noeul.png"
+        },
+        {
+            "name": "Gyeong-seok (Player 246)",
+            "description": "Lee Jin-wook is a caring father, desperate to offer the best to his family.",
+            "score": 12,
+            "image": "./images/characters/squidGame/Gyeong.png"
+        },
+        {
+            "name": "Kang Sae-byeok (Player 067)",
+            "description": "Hoyeon plays a fearless, independent woman with survival skills.",
+            "score": 11,
+            "image": "./images/characters/squidGame/Saebyeok.png"
+        },
+        {
+            "name": "Cho Sang-woo (Player 218)",
+            "description": "Park Hae-soo is a brilliant and ambitious player, capable of smart plans and strategies.",
+            "score": 10,
+            "image": "./images/characters/squidGame/Sangwoo.png"
+        },
+        {
+            "name": "Kim Jun-hee (Player 222)",
+            "description": "Jo Yuri plays the role of an emotional contestant who is able to take the right decisions.",
+            "score": 10,
+            "image": "./images/characters/squidGame/Junhee.png"
+        },
+        {
+            "name": "Oh Il-nam (Player 001)",
+            "description": "Oh Yeong-su is a gentle old man that wants to feel alive again by joining the deadly games.",
+            "score": 9,
+            "image": "./images/characters/squidGame/Ilnam.png"
+        },
+        {
+            "name": "Park Jung-bae (Player 390)",
+            "description": "Lee Seo-hwan is a grounded participant with patience and situational awareness.",
+            "score": 8,
+            "image": "./images/characters/squidGame/Jungbae.png"
+        }
+    ]
+}

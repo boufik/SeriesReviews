@@ -1,0 +1,126 @@
+{
+    "id": "attack-on-titan",
+    "title": "Attack on Titan",
+    "score": 95,
+    "image": "./images/background/attackOnTitanLogo.png",
+    "description": "Humanity fights for survival against giant humanoid Titans that devour people. As the mysteries unfold, the true nature of the world and the Titans is revealed in shocking ways.",
+    "review": "Attack on Titan revolutionized anime with its dark themes, complex world-building, and jaw-dropping plot twists. The animation is stunning, particularly during the intense action sequences. The story evolves from simple survival horror to an intricate political thriller with moral ambiguity. Every season raises the stakes and delivers answers while creating new questions. A modern masterpiece.",
+    "genres": ["Anime", "Dark Fantasy", "Action", "4 seasons", "93 episodes"],
+    "episodes": 93,
+    "ratings": {
+        "clever": 92,
+        "suspense": 98,
+        "animation": 93,
+        "plot": 98,
+        "rewatch": 88,
+        "pacing": 92,
+        "worldBuilding": 95,
+        "characterDevelopment": 93
+    },
+    "favouriteCharacters": [
+        {
+            "name": "Levi Ackerman",
+            "description": "Disciplined | Unbreakable | Deadly",
+            "score": 96,
+            "image": "./images/characters/attackOnTitan/Levi.png"
+        },
+        {
+            "name": "Mikasa Ackerman",
+            "description": "Loyal | Fearless | Protective",
+            "score": 95,
+            "image": "./images/characters/attackOnTitan/Mikasa.png"
+        },
+        {
+            "name": "Armin Arlert",
+            "description": "Intelligent | Strategic | Compassionate",
+            "score": 92,
+            "image": "./images/characters/attackOnTitan/Armin.png"
+        },
+        {
+            "name": "Hange Zoe",
+            "description": "Curious | Visionary | Energetic",
+            "score": 88,
+            "image": "./images/characters/attackOnTitan/Hange.png"
+        }
+    ],
+    "charactersCast": [
+        {
+            "name": "Armin Arlert",
+            "description": "A thoughtful strategist whose empathy and brilliance help humanity progress.",
+            "score": 93,
+            "image": "./images/characters/attackOnTitan/Armin.png"
+        },
+        {
+            "name": "Eren Yeager",
+            "description": "A determined fighter, ready to die for freedom.",
+            "score": 85,
+            "image": "./images/characters/attackOnTitan/Eren.png"
+        },
+        {
+            "name": "Mikasa Ackerman",
+            "description": "A fearless and skilled warrior, a valuable asset of humanity against the titans.",
+            "score": 83,
+            "image": "./images/characters/attackOnTitan/Mikasa.png"
+        },
+        {
+            "name": "Connie Springer",
+            "description": "A humorous individual who tries to mitigate the effects of loss and war.",
+            "score": 68,
+            "image": "./images/characters/attackOnTitan/Connie.png"
+        },
+        {
+            "name": "Jean Kirstein",
+            "description": "An arrogant person who transforms into a responsible leader for the good of humanity.",
+            "score": 67,
+            "image": "./images/characters/attackOnTitan/Jean.png"
+        },
+        {
+            "name": "Hange Zoe",
+            "description": "An eccentric scientist who is obsessed of learning the true nature of titans.",
+            "score": 56,
+            "image": "./images/characters/attackOnTitan/Hange.png"
+        },
+        {
+            "name": "Levi Ackerman",
+            "description": "The strongest human warrior, a leader renowned for his unmatched combat skill and lethal precision.",
+            "score": 55,
+            "image": "./images/characters/attackOnTitan/Levi.png"
+        },
+        {
+            "name": "Reiner Braun",
+            "description": "A conflicted warrior, trying to balance his past actions at the present.",
+            "score": 49,
+            "image": "./images/characters/attackOnTitan/Reiner.png"
+        },
+        {
+            "name": "Sasha Braus",
+            "description": "A cheerful sniper, known for her love for eating food.",
+            "score": 47,
+            "image": "./images/characters/attackOnTitan/Sasha.png"
+        },
+        {
+            "name": "Erwin Smith",
+            "description": "The ideal leader, a fearless commander ready to sacrifice himself for humanity.",
+            "score": 42,
+            "image": "./images/characters/attackOnTitan/Erwin.png"
+        },
+        {
+            "name": "Zeke",
+            "description": "A careful and strategic antagonist with controversial ideals.",
+            "score": 29,
+            "image": "./images/characters/attackOnTitan/Zeke.png"
+        },
+        {
+            "name": "Annie Leonhart",
+            "description": "A quiet war machine, a woman who fights with her inner self.",
+            "score": 26,
+            "image": "./images/characters/attackOnTitan/Annie.png"
+        },
+        {
+            "name": "Bertoldt Hoover",
+            "description": "A timid and responsible soldier with unclear identity.",
+            "score": 22,
+            "image": "./images/characters/attackOnTitan/Bertoldt.png"
+        }
+    ]
+}
