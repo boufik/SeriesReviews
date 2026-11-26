@@ -11,20 +11,22 @@ const prisonBreakData =
     episodes: 90,
     ratings: {
         clever: 100,
-        suspense: 95,
-        acting: 88,
+        suspense: 98,
+        acting: 90,
         plot: 98,
-        rewatch: 90,
-        cinematography: 80,
-        pacing: 91,
-        worldBuilding: 84,
-        characterDevelopment: 93
+        rewatch: 94,
+        cinematography: 82,
+        pacing: 93,
+        worldBuilding: 86,
+        characterDevelopment: 92
     },
     favouriteCharacters: [
-        { name: "Alexander Mahone", description: "Brilliant | Controversial | Obsessive", score: 97, image: "./images/characters/prisonBreak/AlexanderMahone.png" },
-        { name: "Michael Scofield", description: "Genius | Compassionate | Protective", score: 95, image: "./images/characters/prisonBreak/MichaelScofield.png" },
-        { name: "Lincoln Burrows", description: "Faithful | Strong  | Redemptive", score: 90, image: "./images/characters/prisonBreak/LincolnBurrows.png" }
-    ],
+        { name: "Alexander Mahone", description: "Brilliant | Controversial | Obsessive", score: 100, image: "./images/characters/prisonBreak/AlexanderMahone.png" },
+        { name: "Michael Scofield", description: "Genius | Compassionate | Protective", score: 96, image: "./images/characters/prisonBreak/MichaelScofield.png" },
+        { name: "Lincoln Burrows", description: "Faithful | Strong  | Redemptive", score: 92, image: "./images/characters/prisonBreak/LincolnBurrows.png" },
+        { name: "Fernando Sucre", description: "Faithful | Kind-hearted | Protective", score: 90, image: "./images/characters/prisonBreak/Sucre.png" }
+      
+      ],
     charactersCast: [
         { name: "Michael Scofield", description: "A genius engineer with gifted nature, a protective brother with self-sacrifising nature.", score: 90, image: "./images/characters/prisonBreak/MichaelScofield.png" },
         { name: "Lincoln Burrows", description: "A wrongly convicted individual who remains resilient even under unfavorable conditions.", score: 90, image: "./images/characters/prisonBreak/LincolnBurrows.png" },
@@ -423,8 +425,145 @@ const chernobylData =
 
 
 
+// 10. Daredevil (2015-2018)
+const daredevilData =
+{
+    id: "daredevil",
+    title: "Daredevil",
+    score: 97,
+    image: "./images/background/DaredevilLogo.png",
+    description: "Daredevil follows Matt Murdock, a lawyer blinded as a child whose remaining senses were heightened to superhuman levels. By day he fights for justice in the courtroom of Hell's Kitchen, and by night he becomes a masked vigilante, confronting the crime lords, assassins and secret organizations that the law cannot reach.",
+    review: "Daredevil is a grounded, brutal and beautifully crafted superhero drama that feels more like a crime saga than a comic book adaptation. The hallway fight scenes are legendary, the faith-versus-violence conflict inside Matt gives the show real depth, and Vincent D'Onofrio's Wilson Fisk is one of the most compelling villains ever put on screen. Every season raises a different moral question, while keeping the tension and the emotional stakes high from start to finish.",
+    genres: ["Superhero", "Crime Drama", "Legal Drama", "Action", "3 seasons", "39 episodes"],
+    episodes: 39,
+    ratings: {
+        clever: 92,
+        suspense: 95,
+        acting: 95,
+        plot: 97,
+        rewatch: 86,
+        cinematography: 96,
+        pacing: 91,
+        worldBuilding: 94,
+        characterDevelopment: 97
+    },
+    favouriteCharacters: [
+        { name: "Karen Page", description: "Brave | Curious | Resilient", score: 96, image: "./images/characters/daredevil/Karen.png" },
+        { name: "Matt Murdock", description: "Righteous | Conflicted | Relentless", score: 95, image: "./images/characters/daredevil/Matt.png" },
+        { name: "Foggy Nelson", description: "Loyal | Funny | Honest", score: 95, image: "./images/characters/daredevil/Foggy.png" },
+        { name: "Father Lantom", description: "Wise | Kind | Forgiving", score: 94, image: "./images/characters/daredevil/Lantom.png" },
+        { name: "Wilson Fisk", description: "Imposing | Calculated | Complex", score: 92, image: "./images/characters/daredevil/Fisk.png" },  
+        { name: "Ray Nadeem", description: "Principled | Devoted | Redemptive", score: 90, image: "./images/characters/daredevil/Ray.png" }
+    ],
+    charactersCast: [
+        { name: "Matt Murdock", description: "A blind lawyer with heightened senses who fights crime as a masked vigilante, torn between his faith and his violence.", score: 39, image: "./images/characters/daredevil/Matt.png" },
+        { name: "Karen Page", description: "A brave and curious investigator who refuses to stay silent when she uncovers the truth.", score: 39, image: "./images/characters/daredevil/Karen.png" },
+        { name: "Foggy Nelson", description: "Matt's best friend and law partner, whose humor and moral compass keep the team grounded.", score: 38, image: "./images/characters/daredevil/Foggy.png" },
+        { name: "Wilson Fisk", description: "A powerful crime lord who believes he is saving his city, combining brutal rage with quiet vulnerability.", score: 27, image: "./images/characters/daredevil/Fisk.png" },
+        { name: "Brett Mahoney", description: "An honest NYPD sergeant who quietly helps Matt and his friends while staying loyal to the badge.", score: 18, image: "./images/characters/daredevil/Brett.png" },
+        { name: "Mitchell Ellison", description: "The demanding but fair editor of the New York Bulletin, who stands by his reporters.", score: 16, image: "./images/characters/daredevil/Ellison.png" },
+        { name: "Ray Nadeem", description: "A struggling FBI agent who chases a career breakthrough, until he realizes the cost of serving Fisk.", score: 13, image: "./images/characters/daredevil/Ray.png" },
+        { name: "Frank Castle", description: "A grieving veteran who wages a merciless one-man war against the criminals of New York.", score: 12, image: "./images/characters/daredevil/Frank.png" },
+        { name: "Elektra Natchios", description: "A dangerous and seductive assassin from Matt's past, drawn to violence and chaos.", score: 11, image: "./images/characters/daredevil/Elektra.png" },
+        { name: "Benjamin Poindexter", description: "A gifted but unstable FBI agent with deadly precision, manipulated into becoming Matt's dark mirror.", score: 11, image: "./images/characters/daredevil/Dex.png" },
+        { name: "Father Lantom", description: "A compassionate priest and Matt's confidant, who guides him through his doubts about faith and violence.", score: 11, image: "./images/characters/daredevil/Lantom.png" },
+        { name: "Vanessa Marianna", description: "An elegant art gallery curator who becomes Fisk's love and his most trusted partner.", score: 11, image: "./images/characters/daredevil/Vanessa.png" },
+        { name: "Marci Stahl", description: "A sharp, ambitious lawyer whose sarcasm hides a loyal heart, especially towards Foggy.", score: 11, image: "./images/characters/daredevil/Marci.png" },
+        { name: "James Wesley", description: "Fisk's calm and efficient right-hand man, who handles his business with cold precision.", score: 10, image: "./images/characters/daredevil/Wesley.png" },
+        { name: "Sister Maggie", description: "A strict but caring nun at the orphanage where Matt grew up, hiding a deep personal secret.", score: 9, image: "./images/characters/daredevil/Maggie.png" }
+    ]
+};
+
+
+
+
+// 11. Rififi
+const rififiData =
+{
+    id: "rififi",
+    title: "Rififi",
+    score: 96,
+    image: "./images/background/RififiLogo.png",
+    description: "Rififi (Du rififi chez les hommes) is a 1955 French film noir directed by Jules Dassin. Freshly released from prison, ageing gangster Tony le Stéphanois joins three accomplices to rob a high-end jewellery store in Paris. The meticulously planned break-in succeeds, but greed, betrayal and a rival gang soon turn the triumph into tragedy.",
+    review: "Rififi is the blueprint of the heist genre. Its legendary half-hour safecracking sequence, played in near-complete silence, is a masterclass of tension built purely on images, sound and patience. Beyond the robbery, the film is a fatalistic noir about honour among thieves and the price paid for it, carried by Jean Servais' weary, haunted performance. Decades later, it still feels sharper and more suspenseful than most of the films it inspired.",
+    genres: ["Movie", "Film Noir", "Heist", "Crime Thriller", "1955", "118 minutes"],
+    episodes: 1,
+    ratings: {
+        clever: 96,
+        suspense: 98,
+        acting: 92,
+        plot: 94,
+        rewatch: 88,
+        cinematography: 95,
+        pacing: 90,
+        characterDevelopment: 88
+    },
+    favouriteCharacters: [
+        { name: "Tony le Stéphanois", description: "Weary | Honourable | Ruthless", score: 96, image: "./images/characters/rififi/Tony.png" },
+        { name: "César le Milanais", description: "Skilled | Charming | Weak-willed", score: 92, image: "./images/characters/rififi/Cesar.png" },
+        { name: "Jo le Suédois", description: "Loyal | Devoted | Grateful", score: 90, image: "./images/characters/rififi/Jo.png" }
+    ],
+    charactersCast: [
+        { name: "Tony le Stéphanois", description: "An ageing gangster just out of prison, who plans one last big job while carrying the bitterness of a lost love.", score: 1, image: "./images/characters/rififi/Tony.png" },
+        { name: "Jo le Suédois", description: "Tony's young friend and protégé, a devoted family man who owes Tony his freedom.", score: 1, image: "./images/characters/rififi/Jo.png" },
+        { name: "Mario Ferrati", description: "A cheerful and loyal member of the crew, who brings the idea of the jewellery heist.", score: 1, image: "./images/characters/rififi/Mario.png" },
+        { name: "César le Milanais", description: "An Italian master safecracker whose weakness for women endangers the entire crew.", score: 1, image: "./images/characters/rififi/Cesar.png" },
+        { name: "Louis Grutter", description: "A ruthless nightclub owner and rival gangster, who wants the stolen jewels for himself.", score: 1, image: "./images/characters/rififi/Louis.png" },
+        { name: "Pierre Grutter", description: "Louis' violent, drug-addicted younger brother, who brings brutality into the conflict.", score: 1, image: "./images/characters/rififi/Pierre.png" },
+        { name: "Mado", description: "Tony's former lover, who left him for a rival gangster while he was in prison.", score: 1, image: "./images/characters/rififi/Mado.png" }
+    ]
+};
+
+
+
+
+// 12. Peaky Blinders
+const peakyBlindersData =
+{
+    id: "peaky-blinders",
+    title: "Peaky Blinders",
+    score: 90,
+    image: "./images/background/PeakyBlindersLogo.png",
+    description: "Peaky Blinders follows the Shelby crime family in post-World War I Birmingham, led by the ambitious and cunning Thomas Shelby. Starting from street gangs and illegal betting, the family expands its empire into legitimate business and politics, facing rival gangs, the police, the IRA, and eventually the rise of fascism.",
+    review: "Peaky Blinders is stylish, atmospheric and full of charisma. Cillian Murphy's Tommy Shelby is a magnetic lead - a war-scarred strategist always several moves ahead of his enemies. The cinematography, the slow-motion walks and the modern rock soundtrack give the show a unique identity. While some later seasons lose a bit of focus, the family dynamics, the sharp dialogue and the memorable villains make it a highly addictive crime saga.",
+    genres: ["Period Drama", "Crime Drama", "Gangster", "6 seasons", "36 episodes"],
+    episodes: 36,
+    ratings: {
+        clever: 92,
+        suspense: 88,
+        acting: 96,
+        plot: 87,
+        rewatch: 85,
+        cinematography: 97,
+        pacing: 82,
+        worldBuilding: 90,
+        characterDevelopment: 90
+    },
+    favouriteCharacters: [
+        { name: "Thomas Shelby", description: "Cunning | Ambitious | Haunted", score: 96, image: "./images/characters/peakyBlinders/Tommy.png" },
+        { name: "Alfie Solomons", description: "Unpredictable | Witty | Eccentric", score: 95, image: "./images/characters/peakyBlinders/Alfie.png" },
+        { name: "Polly Gray", description: "Wise | Fierce | Protective", score: 94, image: "./images/characters/peakyBlinders/Polly.png" },
+        { name: "Arthur Shelby", description: "Loyal | Volatile | Tormented", score: 90, image: "./images/characters/peakyBlinders/Arthur.png" }
+    ],
+    charactersCast: [
+        { name: "Thomas Shelby", description: "A war veteran and brilliant strategist who leads the Peaky Blinders and expands the family empire at any cost.", score: 36, image: "./images/characters/peakyBlinders/Tommy.png" },
+        { name: "Arthur Shelby", description: "The eldest Shelby brother, a fierce fighter haunted by the war and his own violent impulses.", score: 36, image: "./images/characters/peakyBlinders/Arthur.png" },
+        { name: "Ada Shelby", description: "The independent Shelby sister, who tries to keep her distance from the family business.", score: 36, image: "./images/characters/peakyBlinders/Ada.png" },
+        { name: "Polly Gray", description: "The family matriarch who kept the business alive during the war, sharp-minded and fearless.", score: 30, image: "./images/characters/peakyBlinders/Polly.png" },
+        { name: "Michael Gray", description: "Polly's ambitious son, who grows from an innocent boy into a dangerous rival.", score: 29, image: "./images/characters/peakyBlinders/Michael.png" },
+        { name: "John Shelby", description: "The impulsive and hot-headed Shelby brother, loyal to the family above everything.", score: 19, image: "./images/characters/peakyBlinders/John.png" },
+        { name: "Alfie Solomons", description: "An unpredictable Jewish gang leader from London, whose loyalty is always uncertain.", score: 14, image: "./images/characters/peakyBlinders/Alfie.png" },
+        { name: "Grace Burgess", description: "An undercover agent who infiltrates the Shelby family and becomes Tommy's great love.", score: 14, image: "./images/characters/peakyBlinders/Grace.png" },
+        { name: "Chester Campbell", description: "A ruthless and corrupt police inspector, determined to destroy the Peaky Blinders.", score: 12, image: "./images/characters/peakyBlinders/Campbell.png" },
+        { name: "Luca Changretta", description: "A vengeful American mafioso who comes to Birmingham seeking a blood vendetta against the Shelbys.", score: 6, image: "./images/characters/peakyBlinders/Luca.png" }
+    ]
+};
+
+
+
+
 // All Series
-const moviesData = [prisonBreakData, breakingBadData, gameOfThronesData, squidGameData, attackOnTitanData, deathnoteData, laCaseDePapelData, theOfficeData, chernobylData];
+const moviesData = [prisonBreakData, breakingBadData, gameOfThronesData, squidGameData, attackOnTitanData, deathnoteData, laCaseDePapelData, theOfficeData, chernobylData, daredevilData, rififiData, peakyBlindersData];
 
 
 
@@ -481,11 +620,6 @@ function renderMovieDetail(movieId) {
         <div class="detail-section">
           <h2 class="section-title">Description</h2>
           <p class="description-text">${movie.description}</p>
-        </div>
-
-        <div class="detail-section">
-          <h2 class="section-title">Review</h2>
-          <p class="review-text">${movie.review}</p>
         </div>
 
         <!-- Ratings -->
