@@ -7,7 +7,6 @@ const prisonBreakData =
     image: "./images/background/prisonBreakLogo.png",
     cardImage: "./images/background/prisonBreakMain.png",
     description: "An engineer gets himself incarcerated to break his wrongly convicted brother out of a maximum security prison. Prison Break is a high-concept thriller built around a brilliant escape plan and relentless momentum. It combines conspiracies, brotherhood, and survival into a narrative that constantly raises the stakes without relying on cheap gimmicks.",
-    review: "Prison Break delivers an adrenaline-fueled ride through its first season with brilliant plotting and character development. The show's strength lies in its meticulous attention to detail and the elaborate escape plan that unfolds. Michael Scofield's genius is matched by the diverse cast of inmates, each with their own motivations. This show is pure adrenaline: smart twists, constant cliffhangers, and clever plans that reward attention. It combines strategy, action, and emotional loyalty.",
     genres: ["Crime Drama", "Action Thriller", "Conspiracy Series", "5 seasons", "90 episodes"],
     episodes: 90,
     ratings: {
@@ -53,7 +52,6 @@ const theOfficeData =
     image: "./images/background/theOfficeLogo.png",
     cardImage: "./images/background/theOfficeMain.png",
     description: "The Office is a mockumentary-style sitcom that follows the everyday lives of employees at the Dunder Mifflin paper company. Through awkward interviews, workplace drama, and absurd situations, the show turns ordinary office life into a source of endless comedy. Its humor is built on character flaws, social discomfort, and human relatability.",
-    review: "The Office excels at blending cringe comedy with heartfelt character moments. Michael Scott’s misguided leadership, Dwight’s intensity, and Jim’s pranks create a perfect balance of chaos and charm. The humor feels natural, the characters grow over time, and the show remains endlessly rewatchable. It’s a comfort series that delivers both laughs and emotional payoff. Undeniably, the best company at day and night, a show that always cheers you up and makes you happier than before!",
     genres: ["Mockumentary", "Sitcom", "Cringe Comedy", "Workplace comedy", "9 seasons", "190 episodes"],
     episodes: 190,
     ratings: {
@@ -110,7 +108,6 @@ const daredevilData =
     image: "./images/background/daredevilLogo.png",
     cardImage: "./images/background/daredevilMain.png",
     description: "Daredevil follows Matt Murdock, a lawyer blinded as a child whose remaining senses were heightened to superhuman levels. By day he fights for justice in the courtroom of Hell's Kitchen, and by night he becomes a masked vigilante, confronting the crime lords, assassins and secret organizations that the law cannot reach.",
-    review: "Daredevil is a grounded, brutal and beautifully crafted superhero drama that feels more like a crime saga than a comic book adaptation. The hallway fight scenes are legendary, the faith-versus-violence conflict inside Matt gives the show real depth, and Vincent D'Onofrio's Wilson Fisk is one of the most compelling villains ever put on screen. Every season raises a different moral question, while keeping the tension and the emotional stakes high from start to finish.",
     genres: ["Superhero", "Crime Drama", "Legal Drama", "Action", "3 seasons", "39 episodes"],
     episodes: 39,
     ratings: {
@@ -125,12 +122,12 @@ const daredevilData =
         characterDevelopment: 95
     },
     favouriteCharacters: [
-        { name: "Karen Page",    description: "Brave • Curious • Resilient",                   score: 96, image: "./images/characters/daredevil/Karen.png" },
-        { name: "Matt Murdock",  description: "Righteous • Conflicted • Relentless",           score: 95, image: "./images/characters/daredevil/Matt.png" },
-        { name: "Foggy Nelson",  description: "Loyal • Funny • Honest",                        score: 95, image: "./images/characters/daredevil/Foggy.png" },
-        { name: "Father Lantom", description: "Wise • Kind • Forgiving",                       score: 94, image: "./images/characters/daredevil/Lantom.png" },
-        { name: "Wilson Fisk",   description: "Kingpin • Imposing • Calculated • Complex",     score: 92, image: "./images/characters/daredevil/WilsonFisk.png" },
-        { name: "Ray Nadeem",    description: "Principled • Devoted • Redemptive",             score: 90, image: "./images/characters/daredevil/Ray.png" }
+        { name: "Karen Page",    description: "Brave • Curious • Resilient",               score: 96, image: "./images/characters/daredevil/Karen.png" },
+        { name: "Matt Murdock",  description: "Righteous • Conflicted • Relentless",       score: 95, image: "./images/characters/daredevil/Matt.png" },
+        { name: "Foggy Nelson",  description: "Loyal • Funny • Honest",                    score: 95, image: "./images/characters/daredevil/Foggy.png" },
+        { name: "Father Lantom", description: "Wise • Kind • Forgiving",                   score: 94, image: "./images/characters/daredevil/Lantom.png" },
+        { name: "Wilson Fisk",   description: "Kingpin • Imposing • Calculated • Complex", score: 92, image: "./images/characters/daredevil/WilsonFisk.png" },
+        { name: "Ray Nadeem",    description: "Principled • Devoted • Redemptive",         score: 90, image: "./images/characters/daredevil/Ray.png" }
     ],
     charactersCast: [
         { name: "Matt Murdock",        description: "A blind lawyer with heightened senses who fights crime as a masked vigilante, torn between his faith and his violence.", score: 39, image: "./images/characters/daredevil/Matt.png" },
@@ -163,7 +160,6 @@ const breakingBadData =
     image: "./images/background/breakingBadLogo.png",
     cardImage: "./images/background/breakingBadMain.png",
     description: "Breaking Bad follows a struggling chemistry teacher who turns to the drug trade after a life-altering diagnosis. What begins as a desperate attempt to provide for family slowly evolves into a dark, character-driven exploration of power, pride, and moral decay, told with exceptional precision and tension.",
-    review: "Breaking Bad is a masterclass in long-form storytelling, built on smart writing, ongoing tension, and unforgettable character arcs. The plot escalates organically, with clever strategies and shocking turns that always feel earned rather than forced. It stands out for its psychological depth, ruthless realism, and the way every choice has consequences. This is not just a crime show - it is a study of ambition and ego wrapped in suspense and explosive drama.",
     genres: ["Crime Drama", "Thriller", "Neo-Western", "Tragedy", "5 seasons", "62 episodes"],
     episodes: 62,
     ratings: {
@@ -208,33 +204,35 @@ const rififiData =
     score: 96,
     image: "./images/background/rififiLogo.png",
     cardImage: "./images/background/rififiMain.png",
-    description: "Rififi (Du rififi chez les hommes) is a 1955 French film noir directed by Jules Dassin. Freshly released from prison, ageing gangster Tony le Stéphanois joins three accomplices to rob a high-end jewellery store in Paris. The meticulously planned break-in succeeds, but greed, betrayal and a rival gang soon turn the triumph into tragedy.",
-    review: "Rififi is the blueprint of the heist genre. Its legendary half-hour safecracking sequence, played in near-complete silence, is a masterclass of tension built purely on images, sound and patience. Beyond the robbery, the film is a fatalistic noir about honour among thieves and the price paid for it, carried by Jean Servais' weary, haunted performance. Decades later, it still feels sharper and more suspenseful than most of the films it inspired.",
-    genres: ["Movie", "Film Noir", "Heist", "Crime Thriller", "1955", "118 minutes"],
-    episodes: 1,
+    description: "Rififi is a 2025 Greek crime mini-series, that is based on true story events. It is inspired by the December 1992 break-in at the Bank of Labour in Athens, often described as the biggest heist in Greek history. Since it still remains unsolved, the screenwriters attempt to give their own take on the story.",
+    genres: ["Crime Drama", "Heist", "True Story", "Mini-series", "1 season", "6 episodes"],
+    episodes: 6,
     ratings: {
-        clever: 96,
-        suspense: 98,
-        acting: 92,
+        clever: 97,
+        suspense: 94,
+        acting: 98,
         plot: 94,
-        rewatch: 88,
-        cinematography: 95,
-        pacing: 90,
-        characterDevelopment: 88
+        rewatch: 84,
+        cinematography: 89,
+        pacing: 93,
+        worldBuilding: 84,
+        characterDevelopment: 92
     },
     favouriteCharacters: [
-        { name: "Tony le Stéphanois", description: "Weary • Honourable • Ruthless",    score: 96, image: "./images/characters/rififi/Tony.png" },
-        { name: "César le Milanais",  description: "Skilled • Charming • Weak-willed", score: 92, image: "./images/characters/rififi/Cesar.png" },
-        { name: "Jo le Suédois",      description: "Loyal • Devoted • Grateful",       score: 90, image: "./images/characters/rififi/Jo.png" }
+        { name: "Nikos",   description: "Good-natured • Polite • Loyal",      score: 100, image: "./images/characters/rififi/Nikos.png" },
+        { name: "Argyris", description: "Dynamic • Funny • Honest",           score: 100, image: "./images/characters/rififi/Argyris.png" },
+        { name: "Olga",    description: "Intelligent • Vengeful • Righteous", score: 90,  image: "./images/characters/rififi/Olga.png" }
     ],
     charactersCast: [
-        { name: "Tony le Stéphanois", description: "An ageing gangster just out of prison, who plans one last big job while carrying the bitterness of a lost love.", score: 1, image: "./images/characters/rififi/Tony.png" },
-        { name: "Jo le Suédois",      description: "Tony's young friend and protégé, a devoted family man who owes Tony his freedom.",                                score: 1, image: "./images/characters/rififi/Jo.png" },
-        { name: "Mario Ferrati",      description: "A cheerful and loyal member of the crew, who brings the idea of the jewellery heist.",                            score: 1, image: "./images/characters/rififi/Mario.png" },
-        { name: "César le Milanais",  description: "An Italian master safecracker whose weakness for women endangers the entire crew.",                               score: 1, image: "./images/characters/rififi/Cesar.png" },
-        { name: "Louis Grutter",      description: "A ruthless nightclub owner and rival gangster, who wants the stolen jewels for himself.",                         score: 1, image: "./images/characters/rififi/Louis.png" },
-        { name: "Pierre Grutter",     description: "Louis' violent, drug-addicted younger brother, who brings brutality into the conflict.",                          score: 1, image: "./images/characters/rififi/Pierre.png" },
-        { name: "Mado",               description: "Tony's former lover, who left him for a rival gangster while he was in prison.",                                  score: 1, image: "./images/characters/rififi/Mado.png" }
+        { name: "Olga",     description: "The mastermind woman behind the greatest heist in Greek history.",        score: 6, image: "./images/characters/rififi/Olga.png" },
+        { name: "Manolis",  description: "A man in debt, searching for a viable solution to help his family.",      score: 6, image: "./images/characters/rififi/Manolis.png" },
+        { name: "Nikos",    description: "A sweet man that has been struck by fate, having to cope with mourning.", score: 6, image: "./images/characters/rififi/Nikos.png" },
+        { name: "Vakis",    description: "An impulsive youngster who gives energy to his companions in the heist.", score: 6, image: "./images/characters/rififi/Vakis.png" },
+        { name: "Michalis", description: "A prisoner, trying to help his father and win his wife back.",            score: 6, image: "./images/characters/rififi/Michalis.png" },
+        { name: "Antonis",  description: "An undertaker that is offered an opportunity that can change his life.",  score: 6, image: "./images/characters/rififi/Antonis.png" },
+        { name: "Argyris",  description: "A playful dwarf with a great taste of humour and a huge soul power.",     score: 6, image: "./images/characters/rififi/Argyris.png" },
+        { name: "Themis",   description: "A silent observer that is proved a catalyst for the heist.",              score: 6, image: "./images/characters/rififi/Themis.png" },
+        
     ]
 };
 
@@ -250,7 +248,6 @@ const attackOnTitanData =
     image: "./images/background/attackOnTitanLogo.png",
     cardImage: "./images/background/attackOnTitanLogo.png",
     description: "Humanity fights for survival against giant humanoid Titans that devour people. As the mysteries unfold, the true nature of the world and the Titans is revealed in shocking ways.",
-    review: "Attack on Titan revolutionized anime with its dark themes, complex world-building, and jaw-dropping plot twists. The animation is stunning, particularly during the intense action sequences. The story evolves from simple survival horror to an intricate political thriller with moral ambiguity. Every season raises the stakes and delivers answers while creating new questions. A modern masterpiece.",
     genres: ["Anime", "Dark Fantasy", "Action", "4 seasons", "93 episodes"],
     episodes: 93,
     ratings: {
@@ -298,7 +295,6 @@ const chernobylData =
     image: "./images/background/chernobylLogo.png",
     cardImage: "./images/background/chernobylMain.png",
     description: "Chernobyl dramatizes the 1986 nuclear disaster in the Soviet Union and the human cost of political secrecy and scientific failure. The series focuses on the bravery, sacrifice, and consequences faced by those who tried to contain the catastrophe.",
-    review: "Chernobyl is a gripping and emotionally intense docudrama that combines historical accuracy with powerful storytelling. The tension is relentless, the performances are outstanding, and the moral weight of every decision feels real. Although it is a miniseries, it is also an unforgettable show that proves how lies can be just as deadly as radiation.",
     genres: ["Historical Drama", "Disaster", "Epic Docudrama", "1 season", "5 episodes"],
     episodes: 5,
     ratings: {
@@ -338,7 +334,6 @@ const gameOfThronesData =
     image: "./images/background/gameOfThronesLogo.png",
     cardImage: "./images/background/gameOfThronesMain.png",
     description: "Game of Thrones is an epic fantasy saga where noble families fight for control of the Iron Throne while an ancient threat rises in the North. Political schemes, brutal wars, and shifting alliances shape a world where power is never secure. The series blends medieval drama with dark fantasy on a massive scale.",
-    review: "Game of Thrones delivers an intense mix of political intrigue, shocking twists, and large-scale battles. The early seasons are defined by smart writing, unpredictable outcomes, and morally complex characters. Power struggles feel realistic, ruthless, and constantly evolving. While the final seasons divided fans, the journey remains one of TV’s most ambitious and unforgettable shows.",
     genres: ["Epic Fantasy", "Drama Action", "Political Intrigue", "8 seasons", "73 episodes"],
     episodes: 73,
     ratings: {
@@ -388,7 +383,6 @@ const squidGameData =
     image: "./images/background/squidGameLogo.png",
     cardImage: "./images/background/squidGameMain.png",
     description: "Squid Game follows financially desperate individuals who accept a mysterious invitation to compete in deadly games for a life-changing prize. What starts as a brutal survival contest expands into a wider exploration of power, exploitation, and moral collapse across multiple seasons, exposing both the players and the system behind the games.",
-    review: "Squid Game delivers intense suspense through simple rules, shocking twists, and high emotional stakes. Beyond its violence, the show succeeds by forcing characters into impossible moral choices and slowly revealing the machinery behind the games.",
     genres: ["Survival Drama", "Psychological Thriller", "Social Commentary", "Dystopian Tragedy", "3 seasons", "22 episodes"],
     episodes: 22,
     ratings: {
@@ -438,7 +432,6 @@ const deathnoteData =
     image: "./images/background/deathnoteLogo.png",
     cardImage: "./images/background/deathnoteMain.png",
     description: "Death Note follows a brilliant high school student who gains the power to kill anyone by writing their name in a supernatural notebook, the Death Note. What begins as an attempt to create a crime-free world quickly turns into a psychological battle of wits between geniuses. The series explores justice, morality, and the danger of absolute power.",
-    review: "Death Note is a gripping psychological thriller, full of mind games, clever strategies, and nonstop tension. The cat-and-mouse battle between Light and L keeps the plot unpredictable and engaging. Every move feels calculated, making the story feel like a real-life chess match. With its dark themes and iconic moments, it remains one of the most unforgettable anime ever made.",
     genres: ["Anime", "Supernatural", "Psychological Thriller", "Mystery", "Crime", "2 seasons", "37 episodes"],
     episodes: 37,
     ratings: {
@@ -483,20 +476,19 @@ const peakyBlindersData =
     score: 90,
     image: "./images/background/peakyBlindersLogo.png",
     cardImage: "./images/background/peakyBlindersMain.png",
-    description: "Peaky Blinders follows the Shelby crime family in post-World War I Birmingham, led by the ambitious and cunning Thomas Shelby. Starting from street gangs and illegal betting, the family expands its empire into legitimate business and politics, facing rival gangs, the police, the IRA, and eventually the rise of fascism.",
-    review: "Peaky Blinders is stylish, atmospheric and full of charisma. Cillian Murphy's Tommy Shelby is a magnetic lead - a war-scarred strategist always several moves ahead of his enemies. The cinematography, the slow-motion walks and the modern rock soundtrack give the show a unique identity. While some later seasons lose a bit of focus, the family dynamics, the sharp dialogue and the memorable villains make it a highly addictive crime saga.",
+    description: "Peaky Blinders follows the Shelby crime family in post-World War I Birmingham, led by the ambitious and cunning Thomas Shelby. Starting from street gangs and illegal betting, the family expands its empire into legitimate business and politics, facing rival gangs, the police, the IRA, and more enemies.",
     genres: ["Period Drama", "Crime Drama", "Gangster", "6 seasons", "36 episodes"],
     episodes: 36,
     ratings: {
-        clever: 92,
-        suspense: 88,
+        clever: 90,
+        suspense: 86,
         acting: 96,
         plot: 87,
         rewatch: 85,
-        cinematography: 97,
+        cinematography: 95,
         pacing: 82,
-        worldBuilding: 90,
-        characterDevelopment: 90
+        worldBuilding: 92,
+        characterDevelopment: 91
     },
     favouriteCharacters: [
         { name: "Thomas Shelby",  description: "Cunning • Ambitious • Haunted",     score: 96, image: "./images/characters/peakyBlinders/Tommy.png" },
@@ -530,7 +522,6 @@ const laCaseDePapelData =
     image: "./images/background/laCasaDePapelLogo.png",
     cardImage: "./images/background/laCasaDePapelLogo.png",
     description: "La Casa de Papel follows a group of highly specialized criminals led by a mysterious mastermind as they attempt an ambitious, high-stakes heist in Spain. What begins as a carefully calculated operation quickly turns into a psychological battle involving loyalty, love, and power. The show blends intense action with emotional drama and strategic mind games.",
-    review: "La Casa de Papel delivers thrilling heist action driven by clever planning, emotional tension, and unpredictable twists. The Professor’s chess-like strategies keep the story engaging, while the crew’s internal conflicts add strong character depth. The series shines in suspense and dramatic moments, even if some later arcs lean more on chaos than logic. It’s stylish, intense, and worth watching.",
     genres: ["Heist", "Crime Drama", "Thriller", "3 seasons", "41 episodes"],
     episodes: 41,
     ratings: {
