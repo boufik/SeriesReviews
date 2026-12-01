@@ -477,7 +477,7 @@ const peakyBlindersData =
     image: "./images/background/peakyBlindersLogo.png",
     cardImage: "./images/background/peakyBlindersMain.png",
     description: "Peaky Blinders follows the Shelby crime family in post-World War I Birmingham, led by the ambitious and cunning Thomas Shelby. Starting from street gangs and illegal betting, the family expands its empire into legitimate business and politics, facing rival gangs, the police, the IRA, and more enemies.",
-    genres: ["Period Drama", "Crime Drama", "Gangster", "6 seasons", "36 episodes"],
+    genres: ["Gangster", "Crime Drama", "Period Drama", "6 seasons", "36 episodes"],
     episodes: 36,
     ratings: {
         clever: 90,
@@ -485,28 +485,32 @@ const peakyBlindersData =
         acting: 96,
         plot: 87,
         rewatch: 85,
-        cinematography: 95,
-        pacing: 82,
-        worldBuilding: 92,
-        characterDevelopment: 91
+        cinematography: 96,
+        pacing: 83,
+        worldBuilding: 90,
+        characterDevelopment: 92
     },
     favouriteCharacters: [
-        { name: "Thomas Shelby",  description: "Cunning • Ambitious • Haunted",     score: 96, image: "./images/characters/peakyBlinders/Tommy.png" },
-        { name: "Alfie Solomons", description: "Unpredictable • Witty • Eccentric", score: 95, image: "./images/characters/peakyBlinders/Alfie.png" },
-        { name: "Polly Gray",     description: "Wise • Fierce • Protective",        score: 94, image: "./images/characters/peakyBlinders/Polly.png" },
-        { name: "Arthur Shelby",  description: "Loyal • Volatile • Tormented",      score: 90, image: "./images/characters/peakyBlinders/Arthur.png" }
+        { name: "Thomas Shelby",  description: "Cunning • Calculated • Haunted",     score: 98, image: "./images/characters/peakyBlinders/Tommy.png" },
+        { name: "Johnny Dogs",    description: "Loyal • Free-spirited • Cheerful",   score: 95, image: "./images/characters/peakyBlinders/Johnny.png" },
+        { name: "Lizzie Stark",   description: "Strong-willed • Resilient • Witty",  score: 84, image: "./images/characters/peakyBlinders/Lizzie.png" },
+        { name: "Arthur Shelby",  description: "Fierce • Troubled • Loyal",          score: 80, image: "./images/characters/peakyBlinders/Arthur.png" }
     ],
     charactersCast: [
-        { name: "Thomas Shelby",    description: "A war veteran and brilliant strategist who leads the Peaky Blinders and expands the family empire at any cost.", score: 36, image: "./images/characters/peakyBlinders/Tommy.png" },
-        { name: "Arthur Shelby",    description: "The eldest Shelby brother, a fierce fighter haunted by the war and his own violent impulses.",                   score: 36, image: "./images/characters/peakyBlinders/Arthur.png" },
-        { name: "Ada Shelby",       description: "The independent Shelby sister, who tries to keep her distance from the family business.",                        score: 36, image: "./images/characters/peakyBlinders/Ada.png" },
-        { name: "Polly Gray",       description: "The family matriarch who kept the business alive during the war, sharp-minded and fearless.",                    score: 30, image: "./images/characters/peakyBlinders/Polly.png" },
-        { name: "Michael Gray",     description: "Polly's ambitious son, who grows from an innocent boy into a dangerous rival.",                                  score: 29, image: "./images/characters/peakyBlinders/Michael.png" },
-        { name: "John Shelby",      description: "The impulsive and hot-headed Shelby brother, loyal to the family above everything.",                             score: 19, image: "./images/characters/peakyBlinders/John.png" },
-        { name: "Alfie Solomons",   description: "An unpredictable Jewish gang leader from London, whose loyalty is always uncertain.",                            score: 14, image: "./images/characters/peakyBlinders/Alfie.png" },
-        { name: "Grace Burgess",    description: "An undercover agent who infiltrates the Shelby family and becomes Tommy's great love.",                          score: 14, image: "./images/characters/peakyBlinders/Grace.png" },
-        { name: "Chester Campbell", description: "A ruthless and corrupt police inspector, determined to destroy the Peaky Blinders.",                             score: 12, image: "./images/characters/peakyBlinders/Campbell.png" },
-        { name: "Luca Changretta",  description: "A vengeful American mafioso who comes to Birmingham seeking a blood vendetta against the Shelbys.",              score: 6,  image: "./images/characters/peakyBlinders/Luca.png" }
+        { name: "Thomas Shelby",    description: "A war veteran and brilliant strategist who leads the Peaky Blinders with cold calculation and big ambitions.", score: 36, image: "./images/characters/peakyBlinders/Tommy.png" },
+        { name: "Arthur Shelby",    description: "The eldest Shelby brother, a fierce fighter with a wild temper and a heart loyal to his family.",              score: 36, image: "./images/characters/peakyBlinders/Arthur.png" },
+        { name: "Ada Shelby",       description: "The rebellious Shelby sister, sharp-tongued and strong-willed, never afraid to stand up to her brothers.",     score: 36, image: "./images/characters/peakyBlinders/Ada.png" },
+        { name: "Polly Gray",       description: "The Shelbys' sharp-minded aunt, who ran the family business while the boys were at war, fearless and wise.",   score: 35, image: "./images/characters/peakyBlinders/Polly.png" },
+        { name: "Charlie Strong",   description: "The Shelbys' uncle, who runs the family yard by the canal and always has the boys' backs.",                    score: 29, image: "./images/characters/peakyBlinders/Charlie.png" },
+        { name: "Michael Gray",     description: "A young relative of the family, curious about Shelbys' world and eager to become part of it.",                 score: 27, image: "./images/characters/peakyBlinders/Michael.png" },
+        { name: "Lizzie Stark",     description: "A street-smart woman from Small Heath with a sharp wit, who knows how to hold her own among gangsters.",       score: 27, image: "./images/characters/peakyBlinders/Lizzie.png" },
+        { name: "Curly",            description: "Charlie's gentle and kind-hearted assistant at the yard, with a special gift for handling horses.",            score: 27, image: "./images/characters/peakyBlinders/Curly.png" },
+        { name: "Finn Shelby",      description: "The youngest Shelby brother, growing up in the shadow of his older siblings and eager to prove himself.",      score: 25, image: "./images/characters/peakyBlinders/Finn.png" },
+        { name: "Johnny Dogs",      description: "A cheerful traveller and the Shelbys' friend since childhood, always ready to lend a hand.",                   score: 23, image: "./images/characters/peakyBlinders/Johnny.png" },
+        { name: "John Shelby",      description: "The hot-headed Shelby brother, quick with his fists and loyal to the family above everything.",                score: 21, image: "./images/characters/peakyBlinders/John.png" },
+        { name: "Grace Burgess",    description: "A charming new barmaid at the Garrison pub, whose singing voice quickly catches Tommy's attention.",           score: 19, image: "./images/characters/peakyBlinders/Grace.png" },
+        { name: "Linda Shelby",     description: "A devout Quaker with strong moral beliefs, who tries to steer the Shelbys towards a more peaceful life.",      score: 17, image: "./images/characters/peakyBlinders/Linda.png" },
+        { name: "Esme Shelby",      description: "A fiery and free-spirited woman, who speaks her mind no matter who stands in front of her.",                   score: 17, image: "./images/characters/peakyBlinders/Esme.png" }
     ]
 };
 
